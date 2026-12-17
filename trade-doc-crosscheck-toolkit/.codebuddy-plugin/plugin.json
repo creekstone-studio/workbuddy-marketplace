@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trade-doc-crosscheck-toolkit",
+  "version": "1.0.0",
+  "description": "进口单证交叉核对工具集：把合同、发票、装箱单、提单、原产地证的同一字段并排比对，标出抄错与串单疑点及人工复核定位。只标证据，不下放行结论。",
+  "author": {
+    "name": "Creekstone Studio",
+    "url": "https://github.com/creekstone-studio"
+  },
+  "homepage": "https://github.com/creekstone-studio",
+  "repository": "https://github.com/creekstone-studio/workbuddy-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "customs",
+    "trade-document",
+    "crosscheck",
+    "evidence",
+    "review"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "进口单证交叉核对工具集",
+          "en": "Import Doc Crosscheck Toolkit"
+        },
+        "description": {
+          "zh": "把进口单证同一字段并排比对，用确定性规则揪出数值抄错与跨票串抄，输出带原文定位的疑点清单，交人工复核。不做 OCR、不做 HS 归类、不下放行结论。",
+          "en": "Puts the same field from five import documents side by side, flags numeric copy-over and cross-shipment mistakes with source locations for human review. No OCR, no HS classification, no release decision."
+        }
+      }
+    }
+  }
+}

@@ -1,11 +1,17 @@
 {
   "name": "workbuddy-marketplace",
-  "description": "Creekstone Studio 插件市场 — AI 味判据工具集（可数判据标注 + 去味效果复验）",
+  "description": "Creekstone Studio 插件市场 — AI 味判据工具集 + 进口单证交叉核对工具集",
   "plugins": [
     {
       "name": "ai-tone-toolkit",
       "source": "./ai-tone-toolkit",
       "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
+      "version": "1.0.0"
+    },
+    {
+      "name": "trade-doc-crosscheck-toolkit",
+      "source": "./trade-doc-crosscheck-toolkit",
+      "description": "进口单证交叉核对：并排比对五类单证同一字段，标出抄错与串单疑点及人工复核定位，只标证据不下放行结论。",
       "version": "1.0.0"
     }
   ],

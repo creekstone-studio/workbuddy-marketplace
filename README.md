@@ -1,6 +1,6 @@
 # Creekstone Studio · WorkBuddy 插件市场
 
-一个 WorkBuddy 插件市场仓库。仓库根目录下的 `.codebuddy-plugin/marketplace.json` 是市场索引，`ai-tone-toolkit/` 是市场里的插件。
+一个 WorkBuddy 插件市场仓库。仓库根目录下的 `.codebuddy-plugin/marketplace.json` 是市场索引，`ai-tone-toolkit/` 与 `trade-doc-crosscheck-toolkit/` 是市场里的插件。
 
 ## 在 WorkBuddy 中导入
 
@@ -12,7 +12,7 @@
 creekstone-studio/workbuddy-marketplace
 ```
 
-4. 确认后即可看到 `AI 味判据工具集`，安装一次即获得全部技能。
+4. 确认后即可看到全部插件，按需安装；每个插件一次安装获得其下全部技能。
 
 > 界面同时支持 `git@github.com:creekstone-studio/workbuddy-marketplace.git`、`https://github.com/creekstone-studio/workbuddy-marketplace.zip` 与本地路径。
 
@@ -29,6 +29,14 @@ creekstone-studio/workbuddy-marketplace
 | `ai-tone-cues` | 对文本逐句标注 AI 味判据，输出可申诉清单 |
 | `ai-tone-evidence-annotator` | 上述能力 + 去味效果复验（比对前后、识别换皮与误删真数据） |
 
+
+### trade-doc-crosscheck-toolkit · 进口单证交叉核对工具集
+
+把合同、发票、装箱单、提单、原产地证里已提取的同一字段并排比对，用确定性规则揪出数值抄错与跨票串抄，输出带原文定位的疑点清单交人工复核。
+
+- `customs-broker-doc-crosscheck` v1.0.1 — 同字段口径、倍率抄错、跨票串抄、必填缺失
+- 红线：不做 OCR、不做 HS 归类、不下放行结论
+
 ## 结构
 
 ```
@@ -43,7 +51,7 @@ workbuddy-marketplace/
         └── ai-tone-evidence-annotator/
 ```
 
-新增技能：放进 `ai-tone-toolkit/skills/`，升 `plugin.json` 的 `version`，用户更新插件即可全量拿到。
+新增技能：放进对应插件的 `skills/`，升该插件 `plugin.json` 的 `version`；新增插件：建目录后在根 `marketplace.json` 的 `plugins` 数组登记。用户更新插件即可全量拿到。
 
 ## 来源
 
