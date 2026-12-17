@@ -7,12 +7,6 @@
       "source": "./ai-tone-toolkit",
       "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
       "version": "1.0.0"
-    },
-    {
-      "name": "probe-plugin",
-      "source": "./probe-plugin",
-      "description": "市场刷新机制观测用临时插件，测试完即删除。",
-      "version": "1.0.0"
     }
   ],
   "owner": {
