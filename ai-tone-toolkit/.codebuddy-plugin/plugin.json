@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-tone-toolkit",
+  "version": "1.0.0",
+  "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
+  "author": {
+    "name": "Creekstone Studio",
+    "url": "https://github.com/creekstone-studio"
+  },
+  "homepage": "https://github.com/creekstone-studio",
+  "repository": "https://github.com/creekstone-studio/workbuddy-marketplace",
+  "license": "MIT",
+  "keywords": ["ai-tone", "writing", "review", "evidence", "annotation"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "AI 味判据工具集",
+          "en": "AI Tone Evidence Toolkit"
+        },
+        "description": {
+          "zh": "把「有 AI 味」拆成可数、可反驳的判据清单：逐句标出三段式、破折号密度、模糊归因等命中片段与字位，附申诉理由。只标证据，不判归属、不改原文、不给 AI 率。含基础标注与去味效果复验两个技能。",
+          "en": "Turns 'sounds AI-written' into countable, appealable evidence: flags parallelism, dash density, vague attribution and more with exact snippets and positions. Two skills: cue annotation and de-AI-ing verification. Never rewrites, never decides authorship."
+        }
+      }
+    }
+  }
+}

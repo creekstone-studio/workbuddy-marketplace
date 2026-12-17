@@ -1,0 +1,16 @@
+{
+  "name": "workbuddy-marketplace",
+  "description": "Creekstone Studio 插件市场 — AI 味判据工具集（可数判据标注 + 去味效果复验）",
+  "plugins": [
+    {
+      "name": "ai-tone-toolkit",
+      "source": "./ai-tone-toolkit",
+      "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
+      "version": "1.0.0"
+    }
+  ],
+  "owner": {
+    "name": "Creekstone Studio",
+    "url": "https://github.com/creekstone-studio"
+  }
+}
