@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creekstone Studio · Skill 矩阵</title>
+<style>
+:root{--ink:#171923;--muted:#5c6270;--line:#e3e7f0;--paper:#f6f7fb;--card:#ffffff;
+--brand:#4f46e5;--brand2:#0d9488;--chip:#eef0ff;--chiptext:#3730a3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--brand)}
+.hero{max-width:1080px;margin:0 auto;padding:56px 24px 12px}
+.brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand2);font-weight:700}
+.hero h1{font-size:34px;line-height:1.3;margin:10px 0 10px;letter-spacing:-.01em;
+background:linear-gradient(90deg,#4f46e5,#0d9488);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{max-width:760px;color:var(--muted);margin:0 0 14px}
+.stats{font-size:13px;color:var(--muted);margin-bottom:22px}
+#q{width:100%;max-width:520px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;
+font-size:15px;background:#fff;color:var(--ink);outline:none}
+#q:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(79,70,229,.12)}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+.grid{max-width:1080px;margin:18px auto 0;padding:0 24px;display:grid;
+grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 16px;
+display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.card h2{font-size:18px;line-height:1.35;margin:0}
+.ver{font-size:12px;color:var(--muted);white-space:nowrap}
+.ids{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ids code{font-size:12px;background:#f1f3f8;border-radius:6px;padding:2px 6px;color:#374151}
+.plug{font-size:12px;color:var(--brand2);border:1px solid rgba(13,148,136,.35);border-radius:999px;padding:1px 8px}
+.pain{margin:0;color:#333a49;font-size:14.5px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;background:var(--chip);color:var(--chiptext);border-radius:999px;padding:2px 9px}
+.go{font-size:13.5px;text-decoration:none;font-weight:600;margin-top:2px}
+.go:hover{text-decoration:underline}
+.install{max-width:1080px;margin:40px auto 0;padding:22px 24px;background:#fff;border:1px solid var(--line);
+border-radius:14px}
+.install h2{font-size:18px;margin:0 0 8px}
+.install ol{margin:0;padding-left:20px}
+.install code{background:#f1f3f8;border-radius:6px;padding:2px 6px}
+footer{max-width:1080px;margin:0 auto;padding:26px 24px 48px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="brand">creekStone Studio</div>
+<h1>把岗位里最烦的一步，做成一张能自己跑的核对单</h1>
+<p class="lede">本地运行、只标不改、不联网。每个 skill 一张卡：替谁解决哪一步、对应哪些用户会说的话；卡片点进去是源码与实跑输出。</p>
+<div class="stats">3 个 skill · 2 个插件 · 更新 2026-12-19</div>
+<input id="q" type="search" placeholder="搜岗位、场景或你会说的话，例如：对账 / 审单 / 报销" aria-label="搜技能">
+<div class="hint">匹配 <b id="n">3</b> 个技能</div>
+</header>
+<main class="grid" id="grid">
+<article class="card" data-k="ai味判据标注器 ai-tone-cues ai tone evidence annotator 逐句标出「凭什么判有 ai 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单。只标不改，不判是否 ai 生成。 ai味检测 文章判据 审稿复核 去ai味前先看清判据 可申诉清单 tone evidence ai writing cues"><div class="card-top"><h2>AI味判据标注器</h2><span class="ver">v1.0.0</span></div><div class="ids"><code>ai-tone-cues</code><span class="plug">ai-tone-toolkit</span></div><p class="pain">逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单。只标不改，不判是否 AI 生成。</p><div class="chips"><span class="chip">AI味检测</span><span class="chip">文章判据</span><span class="chip">审稿复核</span><span class="chip">去AI味前先看清判据</span><span class="chip">可申诉清单</span><span class="chip">tone evidence</span><span class="chip">AI writing cues</span></div><a class="go" href="https://github.com/creekstone-studio/workbuddy-marketplace/tree/master/ai-tone-toolkit/skills/ai-tone-cues" target="_blank" rel="noopener">源码与实跑输出 →</a></article>
+<article class="card" data-k="ai味判据标注器 ai-tone-evidence-annotator ai tone evidence annotator 逐句标出「凭什么判有 ai 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单；另可复验去味效果——比对清理前后判据变化、抓换皮与误删真数据。只标不改，不判是否 ai 生成。 ai味检测 文章判据 审稿复核 去ai味前先看清判据 去ai味效果复验 可申诉清单 tone evidence ai writing cues"><div class="card-top"><h2>AI味判据标注器</h2><span class="ver">v1.2.0</span></div><div class="ids"><code>ai-tone-evidence-annotator</code><span class="plug">ai-tone-toolkit</span></div><p class="pain">逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单；另可复验去味效果——比对清理前后判据变化、抓换皮与误删真数据。只标不改，不判是否 AI 生成。</p><div class="chips"><span class="chip">AI味检测</span><span class="chip">文章判据</span><span class="chip">审稿复核</span><span class="chip">去AI味前先看清判据</span><span class="chip">去AI味效果复验</span><span class="chip">可申诉清单</span><span class="chip">tone evidence</span><span class="chip">AI writing cues</span></div><a class="go" href="https://github.com/creekstone-studio/workbuddy-marketplace/tree/master/ai-tone-toolkit/skills/ai-tone-evidence-annotator" target="_blank" rel="noopener">源码与实跑输出 →</a></article>
+<article class="card" data-k="报关员·进口单证串抄核对单 customs-broker-doc-crosscheck customs broker import doc crosscheck 给报关员用的进口单证交叉核对表，把五类单证的同一字段并排比对，揪出抄错与串单，只标疑点给定位，不放行。 审单 单证核对 发票和合同对不上 装箱单和提单数量不一致 怀疑串单抄错"><div class="card-top"><h2>报关员·进口单证串抄核对单</h2><span class="ver">v1.0.1</span></div><div class="ids"><code>customs-broker-doc-crosscheck</code><span class="plug">trade-doc-crosscheck-toolkit</span></div><p class="pain">给报关员用的进口单证交叉核对表，把五类单证的同一字段并排比对，揪出抄错与串单，只标疑点给定位，不放行。</p><div class="chips"><span class="chip">审单</span><span class="chip">单证核对</span><span class="chip">发票和合同对不上</span><span class="chip">装箱单和提单数量不一致</span><span class="chip">怀疑串单抄错</span></div><a class="go" href="https://github.com/creekstone-studio/workbuddy-marketplace/tree/master/trade-doc-crosscheck-toolkit/skills/customs-broker-doc-crosscheck" target="_blank" rel="noopener">源码与实跑输出 →</a></article>
+</main>
+<section class="install">
+<h2>怎么装</h2>
+<ol>
+<li>打开 WorkBuddy，左侧点 <b>插件</b> → <b>+</b>（添加市场）</li>
+<li>市场源填 <code>creekstone-studio/workbuddy-marketplace</code></li>
+<li>按需安装插件，一次拿到插件下的全部 skill</li>
+</ol>
+</section>
+<footer>MIT License · © Creekstone Studio · <a href="https://creekstone.studio/">creekstone.studio</a></footer>
+<script>
+(function(){
+  var q=document.getElementById('q'), n=document.getElementById('n');
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  if(!q) return;
+  q.addEventListener('input', function(){
+    var v=q.value.trim().toLowerCase(), c=0;
+    cards.forEach(function(el){
+      var hit=!v || (el.getAttribute('data-k')||'').indexOf(v)>=0;
+      el.style.display=hit?'':'none';
+      if(hit) c++;
+    });
+    if(n) n.textContent=c;
+  });
+})();
+</script>
+</body>
+</html>

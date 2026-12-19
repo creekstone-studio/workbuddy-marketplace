@@ -20,7 +20,7 @@
         "AI writing cues"
       ],
       "showcase": "ai-tone-toolkit/skills/ai-tone-cues/showcase.md",
-      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/main/ai-tone-toolkit/skills/ai-tone-cues",
+      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/master/ai-tone-toolkit/skills/ai-tone-cues",
       "status": "free-open-source"
     },
     {
@@ -41,7 +41,7 @@
         "AI writing cues"
       ],
       "showcase": "ai-tone-toolkit/skills/ai-tone-evidence-annotator/showcase.md",
-      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/main/ai-tone-toolkit/skills/ai-tone-evidence-annotator",
+      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/master/ai-tone-toolkit/skills/ai-tone-evidence-annotator",
       "status": "free-open-source"
     },
     {
@@ -59,7 +59,7 @@
         "怀疑串单抄错"
       ],
       "showcase": "trade-doc-crosscheck-toolkit/skills/customs-broker-doc-crosscheck/showcase.md",
-      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/main/trade-doc-crosscheck-toolkit/skills/customs-broker-doc-crosscheck",
+      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/master/trade-doc-crosscheck-toolkit/skills/customs-broker-doc-crosscheck",
       "status": "free-open-source"
     }
   ]
