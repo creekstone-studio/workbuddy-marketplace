@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-tone-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
   "author": {
     "name": "Creekstone Studio",
@@ -10,7 +10,13 @@
   "homepage": "https://github.com/creekstone-studio",
   "repository": "https://github.com/creekstone-studio/workbuddy-marketplace",
   "license": "MIT",
-  "keywords": ["ai-tone", "writing", "review", "evidence", "annotation"],
+  "keywords": [
+    "ai-tone",
+    "writing",
+    "review",
+    "evidence",
+    "annotation"
+  ],
   "extensions": {
     "ai.workbuddy": {
       "schemaVersion": "1.0.0",
