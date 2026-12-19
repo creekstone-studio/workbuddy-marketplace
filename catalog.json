@@ -10,6 +10,7 @@
       "plugin": "ai-tone-toolkit",
       "version": "1.0.0",
       "pain": "逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单。只标不改，不判是否 AI 生成。",
+      "pain_en": "Annotate countable surface cues behind an \"AI-sounding\" verdict (three-part parallelism, dash density, vague attribution, promotional words, abstract-noun stacking, filler endings) with exact snippets and positions. Fl…",
       "triggers": [
         "AI味检测",
         "文章判据",
@@ -30,6 +31,7 @@
       "plugin": "ai-tone-toolkit",
       "version": "1.2.0",
       "pain": "逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单；另可复验去味效果——比对清理前后判据变化、抓换皮与误删真数据。只标不改，不判是否 AI 生成。",
+      "pain_en": "Annotate countable surface cues behind an \"AI-sounding\" verdict (three-part parallelism, dash density, vague attribution, promotional words, abstract-noun stacking, filler endings) with exact snippets and positions; al…",
       "triggers": [
         "AI味检测",
         "文章判据",
@@ -51,6 +53,7 @@
       "plugin": "trade-doc-crosscheck-toolkit",
       "version": "1.0.1",
       "pain": "给报关员用的进口单证交叉核对表，把五类单证的同一字段并排比对，揪出抄错与串单，只标疑点给定位，不放行。",
+      "pain_en": "For customs brokers: cross-checks fields across contract, invoice, packing list, B/L and COO, flags cross-document typos and copy-over errors, marks review points without making the release decision.",
       "triggers": [
         "审单",
         "单证核对",
