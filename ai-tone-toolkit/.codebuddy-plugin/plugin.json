@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-tone-toolkit",
-  "version": "1.0.1",
-  "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
+  "version": "1.0.2",
+  "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。 AI tone evidence toolkit: flags countable cues sentence by sentence into an appealable list; evidence only, never rewrites, never labels authorship.",
   "author": {
     "name": "Creekstone Studio",
     "url": "https://github.com/creekstone-studio"

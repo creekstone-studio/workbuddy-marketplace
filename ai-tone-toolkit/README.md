@@ -8,7 +8,7 @@ Turn "this draft sounds AI-ish" into a countable, appealable list of cues: flags
 
 | Skill 技能 | Version 版本 | What it does 用途 |
 |---|---|---|
-| `ai-tone-cues` | 1.0.0 | Base annotator: sentence-by-sentence cues + appealable list · 基础标注：逐句给可数判据 + 可申诉清单 |
+| `ai-tone-cues` | 1.0.1 | Base annotator: sentence-by-sentence cues + appealable list · 基础标注：逐句给可数判据 + 可申诉清单 |
 | `ai-tone-evidence-annotator` | 1.2.0 | Above plus a de-AI verification mode (compare before/after, catch cosmetic rephrasing and lost real data; `--lang en` output) · 上述能力 + 去味效果复验（比对清理前后、抓换皮与误删真数据；支持英文 `--lang en`） |
 
 ## Who it is for · 给谁用

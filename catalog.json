@@ -8,7 +8,7 @@
       "title_zh": "AI味判据标注器",
       "title_en": "AI Tone Evidence Annotator",
       "plugin": "ai-tone-toolkit",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "pain": "逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单。只标不改，不判是否 AI 生成。",
       "pain_en": "Annotate countable surface cues behind an \"AI-sounding\" verdict (three-part parallelism, dash density, vague attribution, promotional words, abstract-noun stacking, filler endings) with exact snippets and positions. Fl…",
       "triggers": [

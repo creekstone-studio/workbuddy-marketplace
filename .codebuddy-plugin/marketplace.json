@@ -1,17 +1,17 @@
 {
   "name": "workbuddy-marketplace",
-  "description": "Creekstone Studio 插件市场 — AI 味判据工具集 + 进口单证交叉核对工具集",
+  "description": "Creekstone Studio 插件市场 — AI 味判据工具集 + 进口单证交叉核对工具集 · WorkBuddy plugin marketplace: AI tone evidence toolkit + import document crosscheck toolkit.",
   "plugins": [
     {
       "name": "ai-tone-toolkit",
       "source": "./ai-tone-toolkit",
-      "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。",
-      "version": "1.0.1"
+      "description": "AI 味判据工具集：逐句标出可数判据并输出可申诉清单，只标证据、不判归属、不改原文。AI tone evidence toolkit: countable cues into an appealable list; evidence only, never rewrites.",
+      "version": "1.0.2"
     },
     {
       "name": "trade-doc-crosscheck-toolkit",
       "source": "./trade-doc-crosscheck-toolkit",
-      "description": "进口单证交叉核对：并排比对五类单证同一字段，标出抄错与串单疑点及人工复核定位，只标证据不下放行结论。",
+      "description": "进口单证交叉核对：五类单证同一字段并排比对，标出抄错与串单疑点及复核定位，不下放行结论。Import document crosscheck: compares fields across five trade documents and flags typos/copy-overs; no release verdict.",
       "version": "1.0.1"
     }
   ],
