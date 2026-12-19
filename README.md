@@ -64,6 +64,8 @@ MIT
 <!-- CATALOG:START -->
 ## 全部技能目录（自动汇总 · 新技能经 `marketplace_tool.py sync` 自动进表）
 
+> 在线目录（矩阵入口）：https://creekstone-studio.github.io/workbuddy-marketplace/
+
 | 技能 | 插件 | 一句话 | 搜什么能找到它 | 状态 |
 |---|---|---|---|---|
 | **AI味判据标注器** `ai-tone-cues` | `ai-tone-toolkit` | 逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），… | AI味检测 / 文章判据 / 审稿复核 / 去AI味前先看清判据 / 可申诉清单 / tone evidence / AI writing cues | Free · MIT |
