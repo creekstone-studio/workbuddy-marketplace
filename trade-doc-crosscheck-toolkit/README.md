@@ -8,7 +8,7 @@ A desktop self-check for customs brokers and document clerks. Compares the **alr
 
 | Skill 技能 | Version 版本 | What it does 用途 |
 |---|---|---|
-| `customs-broker-doc-crosscheck` | 1.0.1 | Same-field numeric consistency, 10/100/1000× magnitude slips, cross-document copy-overs, missing required fields · 同字段数值口径核对、10/100/1000 倍数量级抄错、跨票串抄、必填字段缺失 |
+| `customs-broker-doc-crosscheck` | 1.0.2 | Same-field numeric consistency, 10/100/1000× magnitude slips, cross-document copy-overs, missing required fields · 同字段数值口径核对、10/100/1000 倍数量级抄错、跨票串抄、必填字段缺失 |
 
 ## Red lines · 红线
 

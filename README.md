@@ -43,7 +43,7 @@ Cross-checks fields already extracted from the contract, invoice, packing list, 
 
 把合同、发票、装箱单、提单、原产地证里已提取的同一字段并排比对，用确定性规则揪出数值抄错与跨票串抄，输出带原文定位的疑点清单交人工复核。
 
-- `customs-broker-doc-crosscheck` v1.0.1 — same-field consistency, 10/100/1000× magnitude slips, cross-document copy-overs, missing required fields · 同字段口径、倍率抄错、跨票串抄、必填缺失
+- `customs-broker-doc-crosscheck` v1.0.2 — same-field consistency, 10/100/1000× magnitude slips, cross-document copy-overs, missing required fields · 同字段口径、倍率抄错、跨票串抄、必填缺失
 - Red lines · 红线：no OCR, no HS classification, no release verdict · 不做 OCR、不做 HS 归类、不下放行结论
 
 ## Layout · 结构

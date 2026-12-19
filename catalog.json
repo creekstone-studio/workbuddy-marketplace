@@ -51,7 +51,7 @@
       "title_zh": "报关员·进口单证串抄核对单",
       "title_en": "Customs Broker Import Doc Crosscheck",
       "plugin": "trade-doc-crosscheck-toolkit",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "pain": "给报关员用的进口单证交叉核对表，把五类单证的同一字段并排比对，揪出抄错与串单，只标疑点给定位，不放行。",
       "pain_en": "For customs brokers: cross-checks fields across contract, invoice, packing list, B/L and COO, flags cross-document typos and copy-over errors, marks review points without making the release decision.",
       "triggers": [
