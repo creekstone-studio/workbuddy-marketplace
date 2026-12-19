@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "updated": "2026-12-19",
+  "source": "creekstone-studio/workbuddy-marketplace",
+  "skills": [
+    {
+      "name": "ai-tone-cues",
+      "title_zh": "AI味判据标注器",
+      "title_en": "AI Tone Evidence Annotator",
+      "plugin": "ai-tone-toolkit",
+      "version": "1.0.0",
+      "pain": "逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单。只标不改，不判是否 AI 生成。",
+      "triggers": [
+        "AI味检测",
+        "文章判据",
+        "审稿复核",
+        "去AI味前先看清判据",
+        "可申诉清单",
+        "tone evidence",
+        "AI writing cues"
+      ],
+      "showcase": "ai-tone-toolkit/skills/ai-tone-cues/showcase.md",
+      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/main/ai-tone-toolkit/skills/ai-tone-cues",
+      "status": "free-open-source"
+    },
+    {
+      "name": "ai-tone-evidence-annotator",
+      "title_zh": "AI味判据标注器",
+      "title_en": "AI Tone Evidence Annotator",
+      "plugin": "ai-tone-toolkit",
+      "version": "1.2.0",
+      "pain": "逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），附原句与命中位置，输出可申诉清单；另可复验去味效果——比对清理前后判据变化、抓换皮与误删真数据。只标不改，不判是否 AI 生成。",
+      "triggers": [
+        "AI味检测",
+        "文章判据",
+        "审稿复核",
+        "去AI味前先看清判据",
+        "去AI味效果复验",
+        "可申诉清单",
+        "tone evidence",
+        "AI writing cues"
+      ],
+      "showcase": "ai-tone-toolkit/skills/ai-tone-evidence-annotator/showcase.md",
+      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/main/ai-tone-toolkit/skills/ai-tone-evidence-annotator",
+      "status": "free-open-source"
+    },
+    {
+      "name": "customs-broker-doc-crosscheck",
+      "title_zh": "报关员·进口单证串抄核对单",
+      "title_en": "Customs Broker Import Doc Crosscheck",
+      "plugin": "trade-doc-crosscheck-toolkit",
+      "version": "1.0.1",
+      "pain": "给报关员用的进口单证交叉核对表，把五类单证的同一字段并排比对，揪出抄错与串单，只标疑点给定位，不放行。",
+      "triggers": [
+        "审单",
+        "单证核对",
+        "发票和合同对不上",
+        "装箱单和提单数量不一致",
+        "怀疑串单抄错"
+      ],
+      "showcase": "trade-doc-crosscheck-toolkit/skills/customs-broker-doc-crosscheck/showcase.md",
+      "url": "https://github.com/creekstone-studio/workbuddy-marketplace/tree/main/trade-doc-crosscheck-toolkit/skills/customs-broker-doc-crosscheck",
+      "status": "free-open-source"
+    }
+  ]
+}

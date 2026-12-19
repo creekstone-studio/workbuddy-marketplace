@@ -60,3 +60,15 @@ workbuddy-marketplace/
 ## License
 
 MIT
+
+<!-- CATALOG:START -->
+## 全部技能目录（自动汇总 · 新技能经 `marketplace_tool.py sync` 自动进表）
+
+| 技能 | 插件 | 一句话 | 搜什么能找到它 | 状态 |
+|---|---|---|---|---|
+| **AI味判据标注器** `ai-tone-cues` | `ai-tone-toolkit` | 逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），… | AI味检测 / 文章判据 / 审稿复核 / 去AI味前先看清判据 / 可申诉清单 / tone evidence / AI writing cues | Free · MIT |
+| **AI味判据标注器** `ai-tone-evidence-annotator` | `ai-tone-toolkit` | 逐句标出「凭什么判有 AI 味」的可数判据（三段式、破折号密度、模糊归因、宣传词、抽象名词堆砌、空泛结尾），… | AI味检测 / 文章判据 / 审稿复核 / 去AI味前先看清判据 / 去AI味效果复验 / 可申诉清单 / tone evidence / AI writing cues | Free · MIT |
+| **报关员·进口单证串抄核对单** `customs-broker-doc-crosscheck` | `trade-doc-crosscheck-toolkit` | 给报关员用的进口单证交叉核对表，把五类单证的同一字段并排比对，揪出抄错与串单，只标疑点给定位，不放行。 | 审单 / 单证核对 / 发票和合同对不上 / 装箱单和提单数量不一致 / 怀疑串单抄错 | Free · MIT |
+
+> 装法：WorkBuddy → 插件 → + → 市场源 `creekstone-studio/workbuddy-marketplace`，或按上表搜索触发词。
+<!-- CATALOG:END -->
