@@ -1,6 +1,42 @@
-# Ai Tone Toolkit
+# AI 味判据工具集 · ai-tone-toolkit
 
-[TODO: 插件用途、包含的技能 / 连接器 / 命令行工具，以及首次使用时需要的授权。]
+把「这本稿子有 AI 味」拆成可数、可反驳的判据清单：逐句标出三段式排比、破折号堆叠、模糊归因、宣传性形容词、抽象名词堆砌、空泛结尾等命中片段与字位，附作者可申诉理由。**只标证据，不判归属、不改原文、不给 AI 率。**
+
+## 包含技能
+
+| 技能 | 版本 | 用途 |
+|---|---|---|
+| `ai-tone-cues` | 1.0.0 | 基础标注：逐句给可数判据 + 可申诉清单 |
+| `ai-tone-evidence-annotator` | 1.2.0 | 上述能力 + 去味效果复验（比对清理前后、抓换皮与误删真数据；支持英文 `--lang en`） |
+
+## 给谁用
+
+审稿人要复核「凭什么判有 AI 味」、投稿作者要逐条申诉、编辑在去 AI 味前先看清判据——三者要的都是同一件事：看见证据，而不是接受判决。
+
+## 红线
+
+- 只标判据与位置，**不判是否 AI 生成、不给 AI 率**。
+- **不改原文**，改不改由作者决定。
+- 判据命中只是可讨论证据，不是结论；复验只做集合级比对，不做逐句对齐。
+
+## 安装
+
+WorkBuddy 插件市场：插件 → + → 市场源填 `creekstone-studio/workbuddy-marketplace`，一次拿到全部技能。
+
+独立仓库（同样内容，供 `npx skills add`）：
+
+```bash
+npx skills add creekstone-studio/ai-tone-cues
+npx skills add creekstone-studio/ai-tone-evidence-annotator
+```
+
+## 来源
+
+技能内容来自 [creekstone-studio/ai-tone-cues](https://github.com/creekstone-studio/ai-tone-cues) 与 [creekstone-studio/ai-tone-evidence-annotator](https://github.com/creekstone-studio/ai-tone-evidence-annotator)，按 WorkBuddy 插件规范重新打包。
+
+## 许可
+
+MIT
 
 <!-- HOOKS:START -->
 ## 出厂钩子（自动生成 · `marketplace_tool.py sync` 维护，块内勿手改）
